@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F4F4"
+    tools:context=".activities.MainActivity">
+
+    <LinearLayout
+        android:id="@+id/supportStatusBar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:background="?attr/colorSurface"
+        android:elevation="20dp"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:id="@+id/statusBar1"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:background="#F4F4F4"
+            android:elevation="20dp"
+            android:gravity="center_vertical"
+            android:layout_weight="1">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/resqbharat_icon"
+                android:scaleType="centerCrop"
+                android:layout_marginLeft="10dp"/>
+
+            <TextView
+                android:id="@+id/statusBarUserNameId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Krrish/ab08rk98"
+                android:textSize="14dp"
+                android:fontFamily="@font/anonymous_pro_bold"
+                android:textColor="#000000"
+                android:layout_marginLeft="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/statusBar2"
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:background="#F4F4F4"
+            android:elevation="20dp"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/mapOpenBtn"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:clickable="true"
+                android:src="@drawable/map" />
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/group_peers"
+                android:layout_marginLeft="15dp"/>
+
+            <TextView
+                android:id="@+id/connectedPeerCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="14dp"
+                android:fontFamily="sans-serif"
+                android:textColor="#000000"
+                android:layout_marginLeft="5dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/messageRV"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="15dp"
+        android:clipToPadding="false"
+        android:background="#F4F4F4"
+        app:layout_constraintTop_toBottomOf="@id/supportStatusBar"
+        app:layout_constraintBottom_toTopOf="@+id/messageComposer"/>
+
+    <LinearLayout
+        android:id="@+id/messageComposer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:background="#F4F4F4"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView
+            android:id="@+id/attachFile"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/attach_file"
+            android:layout_marginRight="10dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Attach"
+            android:layout_gravity="center_vertical"/>
+
+        <EditText
+            android:id="@+id/messageField"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:maxHeight="130dp"
+            android:minLines="1"
+            android:maxLines="5"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:textSize="14dp"
+            android:hint="Type a message..."
+            android:inputType="textCapSentences|textMultiLine"
+            android:fontFamily="@font/anonymouspro_regular"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="@drawable/bg_message_input"
+            android:textCursorDrawable="@drawable/custom_cursor"
+            android:scrollbars="vertical"/>
+
+        <ImageView
+            android:id="@+id/sendMessage"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/send"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Send"
+            android:layout_gravity="center_vertical" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

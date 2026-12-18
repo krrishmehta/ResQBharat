@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="end"
+    android:paddingStart="50dp"
+    android:paddingEnd="12dp"
+    android:paddingVertical="5dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/item_message_sent"
+        android:padding="12dp"
+        android:layout_marginStart="20dp">
+
+        <TextView
+            android:id="@+id/tvSentMessage"
+            android:fontFamily="@font/anonymouspro_regular"
+            android:textSize="13dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:maxWidth="260dp"
+            android:minWidth="60dp"
+            android:padding="5dp"/>
+
+        <TextView
+            android:id="@+id/tvSentTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:textSize="10dp"
+            android:textColor="#C5C5C5"/>
+    </LinearLayout>
+</LinearLayout>

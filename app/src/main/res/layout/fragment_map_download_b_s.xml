@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical"
+    android:scrollbars="vertical"
+    tools:context=".maps.MapDownloadBS">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@android:color/transparent">
+
+        <View
+            android:layout_width="45dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center"
+            android:background="#52665A"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Offline Maps"
+            android:textColor="#000000"
+            android:fontFamily="@font/anonymous_pro_bold"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Download a region to access maps without internet."
+            android:textColor="#A0B1A5"
+            android:fontFamily="@font/anonymouspro_regular"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"/>
+
+        <LinearLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/northCard"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_region_card">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/northRegionName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="North India"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/northRegionDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="J&amp;K, CH, DI, HR, HP, LA, PB, RJ"
+                    android:textColor="#A0B1A5"
+                    android:textSize="12dp"
+                    android:maxLines="2"
+                    android:fontFamily="@font/anonymouspro_regular"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/northRegionSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="↓ 411 MB"
+                    android:textColor="#19F581"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/northSelection"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:gravity="center"
+                android:text="○"
+                android:textColor="#19F581"
+                android:textSize="20dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/southCard"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_region_card">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/southRegionName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="South India"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/southRegionDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="AP, KA, KL, TN, TS, PY, AN, LD"
+                    android:textColor="#A0B1A5"
+                    android:textSize="12dp"
+                    android:maxLines="2"
+                    android:fontFamily="@font/anonymouspro_regular"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/southRegionSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="↓ 728 MB"
+                    android:textColor="#19F581"
+                    android:textStyle="bold"
+                    android:textSize="13dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/southSelection"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:gravity="center"
+                android:text="○"
+                android:textColor="#19F581"
+                android:textSize="20dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/westCard"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_region_card">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/westRegionName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="West India"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/westRegionDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MH, GJ, GA, DH"
+                    android:textColor="#A0B1A5"
+                    android:textSize="12dp"
+                    android:maxLines="2"
+                    android:fontFamily="@font/anonymouspro_regular"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/westRegionSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="↓ 340 MB"
+                    android:textColor="#19F581"
+                    android:textStyle="bold"
+                    android:textSize="13dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:layout_marginTop="5dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/westSelection"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:gravity="center"
+                android:text="○"
+                android:textColor="#19F581"
+                android:textSize="20dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/eastCard"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_region_card">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/eastRegionName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="East India"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/eastRegionDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="BR, JH, OR, WB"
+                    android:textColor="#A0B1A5"
+                    android:textSize="12dp"
+                    android:maxLines="2"
+                    android:fontFamily="@font/anonymouspro_regular"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/eastRegionSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="↓ 310 MB"
+                    android:textColor="#19F581"
+                    android:textStyle="bold"
+                    android:textSize="13dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/eastSelection"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:gravity="center"
+                android:text="○"
+                android:textColor="#19F581"
+                android:textSize="20dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/centralCard"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_region_card">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/centralRegionName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Central India"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/centralRegionDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MP, CG, UP, UT"
+                    android:textColor="#A0B1A5"
+                    android:textSize="12dp"
+                    android:maxLines="2"
+                    android:fontFamily="@font/anonymouspro_regular"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/centralRegionSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="↓ 518 MB"
+                    android:textColor="#19F581"
+                    android:textStyle="bold"
+                    android:textSize="13dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/centralSelection"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:gravity="center"
+                android:text="○"
+                android:textColor="#19F581"
+                android:textSize="20dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/northEastCard"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_region_card">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:id="@+id/northeastRegionName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="North-East India"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/northeastRegionDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="AS, AR, MN, ML, MZ, NL, SK, TR"
+                    android:textColor="#A0B1A5"
+                    android:textSize="12dp"
+                    android:maxLines="2"
+                    android:fontFamily="@font/anonymouspro_regular"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/northeastRegionSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="↓ 148 MB"
+                    android:textColor="#19F581"
+                    android:textStyle="bold"
+                    android:textSize="13dp"
+                    android:fontFamily="@font/anonymous_pro_bold"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/northEastSelection"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:gravity="center"
+                android:text="○"
+                android:textColor="#19F581"
+                android:textSize="20dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/mapDownloadButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="DOWNLOAD MAP"
+            android:textColor="#FFFFFF"
+            android:fontFamily="@font/anonymous_pro_bold"
+            android:textSize="16dp"
+            android:backgroundTint="#000000"
+            android:layout_marginTop="18dp"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

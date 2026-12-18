@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="start"
+    android:paddingStart="10dp"
+    android:paddingEnd="50dp"
+    android:paddingVertical="5dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/item_message_receive"
+        android:padding="12dp">
+        <TextView
+            android:id="@+id/tvReceiveUsername"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:textStyle="bold"
+            android:textSize="12dp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:id="@+id/tvReceiveMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#171717"
+            android:fontFamily="@font/anonymouspro_regular"
+            android:textSize="13dp"
+            android:maxWidth="260dp"
+            android:minWidth="60dp"
+            android:padding="5dp"/>
+
+        <TextView
+            android:id="@+id/tvReceiveTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:textSize="10dp"
+            android:textColor="#777777"/>
+    </LinearLayout>
+</LinearLayout>
